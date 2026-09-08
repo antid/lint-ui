@@ -157,6 +157,11 @@ jobs:
         # init/record/run flow from a scratch project. Reuses the preview
         # server and browsers from the steps above.
         run: bash .github/scripts/smoke-external-install.sh
+
+      - name: Packed-install smoke test
+        # M6: validates the tarballs and installed lint-ui binary rather than
+        # workspace deployment alone. Reuses the preview server and browsers.
+        run: bash .github/scripts/smoke-packed-install.sh
       
       - name: Upload test results
         if: always()
