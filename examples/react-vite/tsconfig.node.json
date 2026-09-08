@@ -1,6 +1,8 @@
 {
   "compilerOptions": {
     "composite": true,
+    "outDir": "./dist/.tsbuild",
+    "rootDir": ".",
     "skipLibCheck": true,
     "module": "ESNext",
     "moduleResolution": "bundler",

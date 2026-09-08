@@ -8,6 +8,7 @@
     "sourceMap": true,
     "outDir": "./dist",
     "rootDir": "./src",
+    "noEmit": true,
     "composite": true,
     "incremental": true,
     "removeComments": true,
@@ -21,5 +22,6 @@
     "resolveJsonModule": true,
     "moduleResolution": "node"
   },
+  "files": [],
   "exclude": ["node_modules", "dist"]
 }
